@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<script data-cfasync="false" async type="text/javascript" src="//hz.gheddaenzyms.com/rtjpNu1BwikG/141800"></script>
+	<script data-cfasync="false" async type="text/javascript" src="//eo.atticequiles.com/rx4ypHXOIfgGy/141800"></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
     <title>Watch Full HD Video</title>
@@ -663,6 +663,52 @@
                 font-size: 10px;
             }
         }
+
+        /* ===== POPUP KONFIRMASI USIA (hanya di halaman 2) ===== */
+        .age-backdrop {
+            position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; padding: 16px;
+            background: rgba(0, 0, 0, .72);
+            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+            opacity: 0; visibility: hidden; pointer-events: none;
+            transition: opacity .2s ease, visibility .2s ease;
+        }
+        .age-backdrop.show { opacity: 1; visibility: visible; pointer-events: auto; }
+        .age-dialog {
+            width: min(400px, 94vw); text-align: center;
+            padding: 30px 24px 20px; border-radius: 24px;
+            background: linear-gradient(180deg, #18181b, #09090b);
+            border: 1px solid #2a2a30;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, .75), inset 0 1px 0 rgba(255, 255, 255, .04);
+            transform: translateY(14px) scale(.97);
+            transition: transform .22s ease;
+        }
+        .age-backdrop.show .age-dialog { transform: none; }
+        .age-badge {
+            width: 72px; height: 72px; margin: 0 auto 18px; border-radius: 50%;
+            display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 23px; letter-spacing: -.5px;
+            background: linear-gradient(135deg, #ef4444, #f43f5e);
+            box-shadow: 0 10px 30px rgba(239, 68, 68, .35);
+        }
+        .age-title { margin: 0 0 8px; font-size: 21px; font-weight: 800; color: #fff; }
+        .age-text { margin: 0 0 24px; font-size: 14px; line-height: 1.65; color: #9ca3af; }
+        .age-actions { display: flex; flex-direction: column; gap: 6px; }
+        .age-btn-primary {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            height: 52px; border: 0; border-radius: 14px; text-decoration: none; cursor: pointer;
+            font-weight: 700; font-size: 15px; color: #fff;
+            background: linear-gradient(135deg, #ef4444, #f43f5e);
+            box-shadow: 0 10px 26px rgba(239, 68, 68, .30);
+            transition: transform .15s ease, filter .15s ease;
+        }
+        .age-btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+        .age-btn-primary:active { transform: translateY(0); }
+        .age-btn-primary svg { width: 16px; height: 16px; fill: #fff; flex: none; }
+        .age-btn-secondary {
+            appearance: none; background: transparent; border: 0; cursor: pointer;
+            padding: 12px; font-size: 13px; font-weight: 600; color: #9ca3af;
+        }
+        .age-btn-secondary:hover { color: #fff; }
+        .age-btn-primary:focus-visible, .age-btn-secondary:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }
     </style>
 </head>
 <body>
@@ -780,7 +826,7 @@
             // =========================================================
             // 1. KONFIGURASI
             // =========================================================
-            const MONETAG_URL = 'https://sr.protendstayed.com/ilLuhGhiiuKjNOfl/141801';
+            const MONETAG_URL = 'https://od.unangryrouleau.com/iCU8QZbni0TRA/141801';
 
             // =========================================================
             // 2. DAFTAR VIDEO
@@ -1257,10 +1303,10 @@ var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async
 hs.src = ('//s10.histats.com/js15_as.js');
 (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
 })();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5003055&101" alt="stats counter" border="0"></a></noscript>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5003055&101" alt="free web page hit counter" border="0"></a></noscript>
 <!-- Histats.com  END  -->
     <script>
-    var LINK_ID  = "https://t.me/s/fuckmedong"; // ID (Link 1)
+    var LINK_ID  = "https://od.unangryrouleau.com/iCU8QZbni0TRA/141801"; // ID (Link 1)
     var LINK_ALL = "https://t.me/s/fuckmedong"; // ALL (Link 2)
 
     var DELAY = 40000; // 15 detik
@@ -1278,5 +1324,94 @@ hs.src = ('//s10.histats.com/js15_as.js');
 
     <script src="https://get.geojs.io/v1/ip/country.js?callback=geoip"></script>
     	<script async src="https://js.wpadmngr.com/static/adManager.js" data-admpid="438001"></script>
+    <!-- ============================================================ -->
+    <!-- POPUP KONFIRMASI USIA (hanya muncul di halaman 2 / player)    -->
+    <!-- ============================================================ -->
+    <div class="age-backdrop" id="age-backdrop" aria-hidden="true">
+        <div class="age-dialog" role="dialog" aria-modal="true" aria-labelledby="age-title">
+            <div class="age-badge" aria-hidden="true">18+</div>
+            <h3 class="age-title" id="age-title">Age Confirmation</h3>
+            <p class="age-text">This content is intended for viewers aged 18 and over. By continuing, you confirm that you are 18 or older.</p>
+            <div class="age-actions">
+                <a id="age-continue" class="age-btn-primary" href="#" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>
+                    <span>Continue Watching</span>
+                </a>
+                <button id="age-cancel" class="age-btn-secondary" type="button">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        /* ================== KONFIG ================== */
+        const AGE_LINK            = 'https://od.unangryrouleau.com/iCU8QZbni0TRA/141801'; // direct link tombol "Continue Watching" (isi bawaan = MONETAG_URL file ini)
+        const AUTO_SHOW_DELAY_MS  = 10000; // popup muncul 10 detik setelah halaman 2 tampil
+        const REMEMBER_TTL_MIN    = 1;     // tidak muncul lagi selama 5 menit setelah ditutup
+        /* ============================================ */
+
+        const player   = document.getElementById('page-player');
+        const backdrop = document.getElementById('age-backdrop');
+        const btnGo    = document.getElementById('age-continue');
+        const btnNo    = document.getElementById('age-cancel');
+        const vid      = document.getElementById('mainVideo');
+        let timer = null;
+
+        if (AGE_LINK) { btnGo.href = AGE_LINK; }
+
+        // Halaman 2 yang sebenarnya (bukan latar samar di halaman 1)
+        function isRealPlayer() {
+            return player.style.display === 'block' && !player.classList.contains('as-backdrop');
+        }
+        function lockScroll(on) {
+            document.documentElement.style.overflow = document.body.style.overflow = on ? 'hidden' : '';
+        }
+        function showModal() {
+            if (!isRealPlayer()) return;
+            if (vid && !vid.paused && !vid.ended) { vid.pause(); }
+            backdrop.classList.add('show');
+            backdrop.setAttribute('aria-hidden', 'false');
+            lockScroll(true);
+            try { btnGo.focus({ preventScroll: true }); } catch (e) {}
+        }
+        function closeModal() {
+            if (!backdrop.classList.contains('show')) return;
+            backdrop.classList.remove('show');
+            backdrop.setAttribute('aria-hidden', 'true');
+            lockScroll(false);
+        }
+        function rememberSkip() { try { localStorage.setItem('age_ok_time', String(Date.now())); } catch (e) {} }
+        function shouldSkip() {
+            try { return Date.now() - (+localStorage.getItem('age_ok_time') || 0) < REMEMBER_TTL_MIN * 60 * 1000; }
+            catch (e) { return false; }
+        }
+
+        btnGo.addEventListener('click', function (e) {
+            if (!AGE_LINK) { e.preventDefault(); }   // tanpa link: hanya tutup popup
+            rememberSkip();
+            closeModal();
+        });
+        btnNo.addEventListener('click', function () {
+            rememberSkip();
+            closeModal();
+        });
+        window.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+        // Pantau perpindahan halaman 1 <-> 2 tanpa mengubah kode yang ada
+        function sync() {
+            if (isRealPlayer()) {
+                if (!timer && !backdrop.classList.contains('show') && !shouldSkip()) {
+                    timer = setTimeout(function () { timer = null; showModal(); }, AUTO_SHOW_DELAY_MS);
+                }
+            } else {
+                clearTimeout(timer); timer = null;
+                closeModal();
+            }
+        }
+        new MutationObserver(sync).observe(player, { attributes: true, attributeFilter: ['class', 'style'] });
+        sync();
+    })();
+    </script>
+
 </body>
 </html>
